@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Noel &amp; Tormenta 💖</title>
+    <title>Noel & Tormenta 💖</title>
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Nunito:wght@400;600&display=swap');
 
@@ -211,17 +211,17 @@
 <body>
 
     <div class="bg-animation"></div>
-
+    
     <!-- Corações de fundo -->
     <div class="floating-hearts" id="hearts-bg"></div>
 
     <div class="card">
-        <h1>Noel &amp; Tormenta</h1>
+        <h1>Noel & Tormenta</h1>
         <p class="intro">Para a minha pessoa favorita ❤️</p>
-
+        
         <div class="declaration-text">
             Minha querida Tormenta,<br><br>
-            Você é a razão pela qual meus dias têm cor e meu coração tem motivo para bater tão forte.
+            Você é a razão pela qual meus dias têm cor e meu coração tem motivo para bater tão forte. 
             Cada momento ao seu lado é um presente que eu guardo no tesouro mais precioso da minha vida.
             Eu te amo não só pelo que você é, mas por quem eu sou quando estou com você.<br><br>
             <strong>Com amor, Noel.</strong>
@@ -237,10 +237,10 @@
         <div class="modal-content">
             <div class="big-heart">❤️</div>
             <div class="surprise-msg">Declaro essa música para você, Tormenta!</div>
-
+            
             <!-- Player do Spotify (Início padrão: 0 segundos) -->
-            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7Gk5OrMYaMRtT2JmgJVAfk?utm_source=generator&amp;theme=0&amp;start=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-
+            <iframe style="border-radius:12px" src="https://open.spotify.com/embed/track/7Gk5OrMYaMRtT2JmgJVAfk?utm_source=generator&theme=0&start=0" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            
             <button class="close-btn" onclick="closeSurprise()">Fechar</button>
         </div>
     </div>
@@ -250,7 +250,7 @@
         function createFloatingHearts() {
             const container = document.getElementById('hearts-bg');
             const symbols = ['💖', '💕', '💗', '🌸'];
-
+            
             setInterval(() => {
                 const heart = document.createElement('span');
                 heart.innerText = symbols[Math.floor(Math.random() * symbols.length)];
